@@ -1,105 +1,105 @@
-<!-- Copy this file to the repo XDeveloper1/XDeveloper1 (root README.md) -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=230&section=header&text=Ankit%20Prajapati&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Founder%20%26%20CEO%20%E2%80%A2%20DringDong&descSize=22&descAlignY=58" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:0f172a,100:0e7490&height=260&section=header&text=ANKIT%20PRAJAPATI&fontSize=58&fontColor=00F5FF&stroke=00F5FF&strokeWidth=1&animation=twinkling&fontAlignY=40&desc=%5B%20Founder%20%26%20CEO%20%2F%2F%20DringDong%20%5D&descSize=20&descColor=39FF14&descAlignY=62" width="100%" alt="header" />
 
-<a href="https://github.com/XDeveloper1"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=EC4899&center=true&vCenter=true&width=720&lines=Building+DringDong+%E2%80%94+live+%C2%B7+party+%C2%B7+gifting+at+scale;Flutter+%C2%B7+Node.js+%C2%B7+.NET+%C2%B7+Kubernetes+on+GCP;Shipping+every+single+day+%F0%9F%9A%80;Founder+who+still+writes+code" alt="typing" /></a>
+<a href="https://github.com/XDeveloper1"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+founder+%C2%B7+full-stack+engineer;%24+kubectl+get+pods+-n+prod+%E2%86%92+all+Running;%24+git+push+origin+main+%E2%86%92+shipping+daily;%24+echo+%22building+DringDong+at+scale%22" alt="typing" /></a>
 
 <p>
-  <a href="https://www.linkedin.com/in/ankitkumar70179"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://dringdong.com"><img src="https://img.shields.io/badge/DringDong-Website-EC4899?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Location-Gurugram%2C%20India-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://komarev.com/ghpvc/?username=XDeveloper1&label=Profile%20views&color=ec4899&style=for-the-badge" />
+  <a href="https://www.linkedin.com/in/ankitkumar70179"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-00F5FF?style=for-the-badge&logo=linkedin&logoColor=00F5FF&labelColor=020617" /></a>
+  <a href="https://dringdong.com"><img src="https://img.shields.io/badge/DRINGDONG-LIVE-39FF14?style=for-the-badge&logo=googlechrome&logoColor=39FF14&labelColor=020617" /></a>
+  <img src="https://img.shields.io/badge/BASE-GURUGRAM%2C%20IN-6366F1?style=for-the-badge&logo=googlemaps&logoColor=6366F1&labelColor=020617" />
+  <img src="https://komarev.com/ghpvc/?username=XDeveloper1&label=VISITORS&color=0e7490&style=for-the-badge&labelColor=020617" />
 </p>
 
 </div>
 
----
+```text
+╔══════════════════════════════════════════════════════════════╗
+║  root@dringdong:~$ cat mission.txt                           ║
+║                                                              ║
+║  > Build a live-streaming universe: live rooms, party rooms, ║
+║    video calls, gifting, agencies & creators.                ║
+║  > Ship fast. Scale on Kubernetes. Never stop iterating.     ║
+╚══════════════════════════════════════════════════════════════╝
+```
 
-## 🎛️ Mission Control
+## 🛰️ `MISSION_CONTROL`
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 DringDong
-> A live-streaming & social entertainment platform — live rooms, party rooms, video calls, virtual gifts, agencies and creators.
-
-| | |
+### 🌌 DringDong
+| MODULE | STATUS |
 |---|---|
-| 🎥 **Live & Party** | Real-time rooms, gifts, PK battles |
-| 🧑‍🤝‍🧑 **Agencies** | Portal for hosts, agencies, coin sellers |
-| 📱 **Apps** | Android + iOS (Flutter) |
-| ☁️ **Infra** | GKE (prod + dev), CI/CD, Cloud Logging |
+| 🎥 Live & Party rooms | `ONLINE` |
+| 🎁 Gifting & PK battles | `ONLINE` |
+| 🧑‍🤝‍🧑 Agency & host portal | `ONLINE` |
+| 📱 Android + iOS (Flutter) | `ONLINE` |
+| ☁️ GKE prod + dev, CI/CD | `ONLINE` |
 
 </td>
 <td width="50%" valign="top">
 
-### 🧭 Right now
-- 🔭 Scaling the platform on **GKE**
-- 💸 Agency payroll, payouts & referral systems
-- ⚡ Cutting latency in call & live flows
-- 🛡️ Hardening auth, fraud & moderation
-- 🎨 Polishing the Flutter app experience
+### 🎯 `CURRENT_OPS`
+- `>` Scaling the platform on **GKE**
+- `>` Payroll, payouts & referral engines
+- `>` Cutting latency in call & live flows
+- `>` Hardening auth, fraud & moderation
+- `>` Polishing the Flutter experience
 
 </td>
 </tr>
 </table>
 
-## 🧰 Tech Stack
+## ⚙️ `TECH_ARSENAL`
 
 <div align="center">
 
-**Mobile & Web**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=grpc&logoColor=white)
-
-**Cloud & DevOps**
-
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-020617?style=for-the-badge&logo=flutter&logoColor=02569B)
+![Dart](https://img.shields.io/badge/Dart-020617?style=for-the-badge&logo=dart&logoColor=00B4AB)
+![React](https://img.shields.io/badge/React-020617?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-020617?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Tailwind](https://img.shields.io/badge/Tailwind-020617?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+<br>
+![Node.js](https://img.shields.io/badge/Node.js-020617?style=for-the-badge&logo=nodedotjs&logoColor=39FF14)
+![.NET](https://img.shields.io/badge/.NET-020617?style=for-the-badge&logo=dotnet&logoColor=8B5CF6)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-020617?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![Redis](https://img.shields.io/badge/Redis-020617?style=for-the-badge&logo=redis&logoColor=DC382D)
+![Kafka](https://img.shields.io/badge/Kafka-020617?style=for-the-badge&logo=apachekafka&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-020617?style=for-the-badge&logo=grpc&logoColor=00F5FF)
+<br>
+![GCP](https://img.shields.io/badge/Google%20Cloud-020617?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-020617?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
+![Docker](https://img.shields.io/badge/Docker-020617?style=for-the-badge&logo=docker&logoColor=2496ED)
+![GitHub Actions](https://img.shields.io/badge/Actions-020617?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![Nginx](https://img.shields.io/badge/Nginx-020617?style=for-the-badge&logo=nginx&logoColor=009639)
+![Firebase](https://img.shields.io/badge/Firebase-020617?style=for-the-badge&logo=firebase&logoColor=FFCA28)
 
 </div>
 
-## 📊 GitHub Pulse
+## 📡 `TELEMETRY`
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/XDeveloper1?style=for-the-badge&logo=github&color=8B5CF6&labelColor=0d1117)
-![Repos](https://img.shields.io/badge/Public%20repos-28-EC4899?style=for-the-badge&logo=github&labelColor=0d1117)
-![Stars](https://img.shields.io/badge/Stars%20earned-9-F59E0B?style=for-the-badge&logo=starship&labelColor=0d1117)
+![Followers](https://img.shields.io/github/followers/XDeveloper1?style=for-the-badge&logo=github&color=0e7490&labelColor=020617&logoColor=00F5FF)
+![Repos](https://img.shields.io/badge/PUBLIC%20REPOS-28-39FF14?style=for-the-badge&logo=github&labelColor=020617&logoColor=39FF14)
+![Stars](https://img.shields.io/badge/STARS-9-6366F1?style=for-the-badge&logo=starship&labelColor=020617&logoColor=6366F1)
 
-<img src="https://ghchart.rshah.org/ec4899/XDeveloper1" alt="contributions" width="95%" />
+<img src="https://ghchart.rshah.org/00F5FF/XDeveloper1" alt="contributions" width="95%" />
 
 </div>
 
-## 📌 Featured
+## 🚀 `FEATURED`
 
-| Project | What it is |
+| PROJECT | DESCRIPTION |
 |---|---|
-| 🚀 **DringDong** | Live-streaming & social platform (company, private repos) |
+| 🌌 **DringDong** | Live-streaming & social platform (company, private repos) |
 | 🎮 [Tic_Tac_Toe](https://github.com/XDeveloper1/Tic_Tac_Toe) | Android game |
 | 💬 [Sandesh](https://github.com/XDeveloper1/Sandesh) | Java messaging app |
 
-## 🤝 Let's talk
+## 📨 `OPEN_CHANNEL`
 
-Hiring Flutter / Node / DevOps folks and open to partnerships — reach out on [LinkedIn](https://www.linkedin.com/in/ankitkumar70179).
+Hiring Flutter / Node / DevOps engineers and open to partnerships → [LinkedIn](https://www.linkedin.com/in/ankitkumar70179)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e7490,50:0f172a,100:020617&height=120&section=footer" width="100%" alt="footer" />
