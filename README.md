@@ -83,7 +83,7 @@
 <div align="center">
 
 ![Followers](https://img.shields.io/github/followers/XDeveloper1?style=for-the-badge&logo=github&color=8B5CF6&labelColor=0d1117)
-![Repos](https://img.shields.io/badge/Public%20repos-73-EC4899?style=for-the-badge&logo=github&labelColor=0d1117)
+![Repos](https://img.shields.io/badge/Public%20repos-28-EC4899?style=for-the-badge&logo=github&labelColor=0d1117)
 ![Stars](https://img.shields.io/badge/Stars%20earned-9-F59E0B?style=for-the-badge&logo=starship&labelColor=0d1117)
 
 <img src="https://ghchart.rshah.org/ec4899/XDeveloper1" alt="contributions" width="95%" />
